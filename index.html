@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aitor Alonso</title>
+    <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="cabecera">
+            <img src="./IMÁGENES/logo.png" alt="Logo">
+            <div>
+                <h1>Aitor Alonso</h1>
+                <p>Apasionado de la programación y la informática</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#SobreMi">Sobre mí</a></li>
+                <li><a href="#Proyectos">Proyectos</a></li>
+                <li><a href="#Habilidades">Habilidades</a></li>
+                <li><a href="#Contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="SobreMi">
+            <h2>Sobre mí</h2>
+            <p>Soy un estudiante que le encanta el mundo de la programación y de la informática, por ello me encuentro
+                cursando el primer curso del Ciclo Formativo de Grado Superior de Desarrollo de Aplicaciones Web</p>
+            <table>
+                <tr>
+                    <td><strong>Nombre y Apellido</strong></td>
+                    <td>Aitor Alonso</td>
+                </tr>
+                <tr>
+                    <td><strong>Ciudad</strong></td>
+                    <td>Móstoles</td>
+                </tr>
+                <tr>
+                    <td><strong>Correo Electrónico</strong></td>
+                    <td><a href="mailto:aitor.alonso8@educa.madrid.org">aitor.alonso8@educa.madrid.org</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Teléfono Móvil</strong></td>
+                    <td><a href="tel:612345678">612345678</a></td>
+                </tr>
+                <tr>
+                    <td><strong>Estudios</strong></td>
+                    <td>
+                        <ul>
+                            <li>Educación Secundaria Obligatoria (ESO)</li>
+                            <li>Bachillerato de Ciencias y Tecnología</li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+            <img src="./IMÁGENES/sobreMi.jpg" alt="Foto de perfil">
+        </section>
+        <section id="Proyectos">
+            <h2>Mis Proyectos</h2>
+            <table>
+                <tr>
+                    <td><strong>Proyecto 1</strong></td>
+                    <td>Aplicación para poder consultar todos tus datos, una app en la que puedas tener acceso a todos
+                        tus documentos (Datos de familiares, tu DNI, tu Nº de Seguridad Social, rentas, citas
+                        sanitarias, facturas...)</td>
+                </tr>
+                <tr>
+                    <td><strong>Proyecto 2</strong></td>
+                    <td>Aplicación para poder gestionar todas las actividades escolar, una app en la que puedas tener lo
+                        necesario de manera visual y sencilla, gestionándote fácilmente las fechas de entrega de tareas,
+                        las horas de estudio, los próximos exámenes...</td>
+                </tr>
+            </table>
+        </section>
+        <section id="Habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Instalación de sistemas operativos</li>
+                <li>Montaje de ordenadores</li>
+                <li>Instalación y uso de máquinas virtuales</li>
+                <li>Software ofimático</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Java</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>MySQL</li>
+
+            </ul>
+        </section>
+        <section id="Contacto">
+            <h2>Contacto</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Datos Personales</legend>
+                    <label>Nombre<br>
+                        <input type="text" name="Nombre" required>
+                    </label><br><br>
+                    <label>Correo Electrónico<br>
+                        <input type="email" name="CorreoElectronico" required>
+                    </label><br><br>
+                    <label>Teléfono Móvil<br>
+                        <input type="tel" name="TelefonoMovil" max="9">
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>Mensaje</legend>
+                    <textarea name="Mensaje" rows="6" cols="90" required></textarea>
+                </fieldset>
+                <label>¿Deseas suscribirte a mi Newslatter?<br>
+                    <input type="radio" name="Newslatter" value="Si" required> Sí
+                    <input type="radio" name="Newslatter" value="No" required> No
+                </label><br><br>
+                <input type="checkbox" name="Consentimiento" value="Consentimiento" required> Consiento el tratamiento
+                de mis datos para poder contactar conmigo<br><br>
+                <button type="reset" name="Restablecer">Restablecer</button><br><br>
+                <button type="submit" name="Enviar">Enviar</button>
+            </form>
+            <p>Sígueme en redes sociales</p>
+            <a href="https://es.linkedin.com/in/aitor-alonso-bonilla-356728397" target="_blank"><img
+                    src="./IMÁGENES/linkedin.png" alt="LinkedIn"></a>
+        </section>
+    </main>
+    <footer>
+        <p>Creado por Aitor Alonso</p>
+    </footer>
+</body>
+
+</html>
